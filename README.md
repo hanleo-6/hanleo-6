@@ -1,4 +1,4 @@
-Hi netizen, wish you a great day!
+Hi there!
 
 ## I'm currently working on:
 - **Linely:** Daily event energy calendar (React Native, Typescript, Expo)
@@ -7,7 +7,7 @@ Hi netizen, wish you a great day!
 - **PintOS:** mini operating systems coursework project (C)
 
 ## I've worked on:
-- **Oxford Tutors Admissions Test Platform:** [`cambridgeandoxfordtutors.com/`](https://cambridgeandoxfordtutors.com/)
+- **Oxford Tutors Admissions Test Platform:** [`cambridgeandoxfordtutors.com/demo`](https://cambridgeandoxfordtutors.com/demo)
   (Next.js, React, Typescript, Supabase)
 
 <!--
