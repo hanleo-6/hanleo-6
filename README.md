@@ -2,7 +2,7 @@ Hi there!
 
 ## I'm currently working on:
 - **Abseil:** Small app to use as an 'escape line' from other dimensions...such as the internet
-- **Mailcat:** Airdrop but for Linux <-> iOS
+- **Mailcat:** Airdrop but between Linux and iOS
 - **Linely:** Daily event energy calendar app (React Native, Typescript, Expo)
 - **Elysium:** leaf seaslug ecosystem terminal sim (Go)
 
