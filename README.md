@@ -1,14 +1,16 @@
 Hi there!
 
 ## I'm currently working on:
-- **Linely:** Daily event energy calendar (React Native, Typescript, Expo)
+- **Abseil:** Small app to use as an 'escape line' from other dimensions...such as the internet
+- **Mailcat:** Airdrop but for Linux <-> iOS
+- **Linely:** Daily event energy calendar app (React Native, Typescript, Expo)
 - **Elysium:** leaf seaslug ecosystem terminal sim (Go)
-  
-- **PintOS:** mini operating systems coursework project (C)
+
 
 ## I've worked on:
 - **Oxford Tutors Admissions Test Platform:** [`cambridgeandoxfordtutors.com/demo`](https://cambridgeandoxfordtutors.com/demo)
   (Next.js, React, Typescript, Supabase)
+- **PintOS:** mini operating systems coursework project (C)
 
 <!--
 **hanleo-6/hanleo-6** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
